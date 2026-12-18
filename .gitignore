@@ -1,0 +1,11 @@
+/发布/
+/tests/*.png
+/tests/*.exe
+*.pdb
+*.tmp
+*-????.txt
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
